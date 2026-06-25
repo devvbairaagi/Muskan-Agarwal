@@ -1,0 +1,6 @@
+{
+  "name": "Personal Context Simulator",
+  "description": "An interactive full-stack sandbox for configuring, testing, and running Gemini Personal Context prompts and AI persona welcome directives.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

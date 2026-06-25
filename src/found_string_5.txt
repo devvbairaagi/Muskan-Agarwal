@@ -1,0 +1,1 @@
+can draft an email accepting the job offer and export it to Gmail
